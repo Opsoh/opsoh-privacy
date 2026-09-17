@@ -1,31 +1,33 @@
-Privacy Policy
+# Privacy Policy
 
-*Simple, privacy-focused iOS utility apps by OpsOh*
+*Privacy-focused utility apps by OpsOh*
 
-OpsOh builds simple, privacy-focused iOS utility apps.
+OpsOh builds focused, privacy-first utility apps for supported platforms, including iPhone, iPad, and Android.
 
-We do not collect, store, or share any personal data.
-All processing happens locally on your device.
+This Privacy Policy applies to OpsOh utility apps that link to this policy.
 
-Our apps do not:
-- Require user accounts
-- Collect personal information
-- Track users
-- Use analytics or advertising SDKs
-- Share data with third parties
+OpsOh does not use these apps to collect, store, sell, or share your personal data for advertising or tracking purposes. App content and user-selected files are processed locally on your device unless you explicitly choose to export, share, or send them elsewhere.
 
-Any files, documents, or images you use in OpsOh apps remain on your device
-and are never uploaded to external servers.
+Our utility apps do not:
 
-Some apps may request access to device features such as Photos or Files solely to perform user-requested actions.
+- Require OpsOh user accounts
+- Track users across apps or websites
+- Use advertising SDKs
+- Sell personal information
+- Use your files, photos, documents, calendar data, or other app content for advertising
 
-This Privacy Policy applies to all apps published by OpsOh.
-This policy may be updated from time to time. Continued use of our apps constitutes acceptance of the updated policy.
+Files, documents, photos, calendar data, and other content you work with in OpsOh utility apps remain on your device unless you explicitly choose to export or share them.
 
-If you contact us for support, we may receive your email address and message,
-which will only be used to respond to your inquiry.
+Some apps may request access to device features such as Photos, Files, Calendars, Camera, or Notifications solely to provide features you choose to use.
 
-If you have any questions about this Privacy Policy, you can contact us at:
+Platform services provided by Apple, Google, or their respective app stores may process limited technical, purchase, subscription, crash, or distribution information according to their own privacy policies. OpsOh does not use that information for advertising or cross-app tracking.
+
+If you contact us for support, we may receive your email address and the information you include in your message. We use that information only to respond to your request and provide support.
+
+This policy may be updated from time to time to reflect changes to OpsOh apps, supported platforms, or applicable services.
+
+If you have any questions about this Privacy Policy, contact us at:
+
 support@opsoh.com
 
-Last updated: January 2026
+Last updated: September 17, 2026
