@@ -2,7 +2,7 @@
 
 *Privacy-focused utility apps by OpsOh*
 
-OpsOh builds focused, privacy-first utility apps for supported platforms, including iPhone, iPad, and Android.
+OpsOh builds focused, privacy-first utility apps for supported platforms, including iPhone, iPad, Mac (macOS), and Android.
 
 This Privacy Policy applies to OpsOh utility apps that link to this policy.
 
@@ -30,4 +30,4 @@ If you have any questions about this Privacy Policy, contact us at:
 
 support@opsoh.com
 
-Last updated: September 17, 2026
+Last updated: December 8, 2026
